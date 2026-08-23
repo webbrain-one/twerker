@@ -1,3 +1,5 @@
+
+
 # Twerker
 
 <div align="center">
@@ -35,6 +37,8 @@ Twerker aims to do one thing and do it well: provide a straightforward, type-saf
 ```bash
 npm install twerker
 ```
+
+Requires Node.js 14.0.0 or later.
 
 ## Quick Start
 
@@ -178,4 +182,4 @@ Dak Washbrook ([@dakdevs on X](https://x.com/dakdevs))
 
 ---
 
-Made with ❤️ using TypeScript and Node.js 
+Made with ❤️ using TypeScript and Node.js
